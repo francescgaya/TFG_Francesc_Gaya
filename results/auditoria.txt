@@ -1,0 +1,109 @@
+# Auditoría de datos – Punto 0
+
+Fecha de ejecución: 2026-04-22 17:43:37
+Versión: 1
+
+## Archivos
+- features_dataset.csv: /content/drive/MyDrive/Colab Notebooks/TFG/data/features_dataset.csv
+
+## Columnas
+- Faltan: []
+- Extra: []
+
+## Tamaño del dataset
+- Filas en features_dataset.csv: 9999
+
+## Label
+- Valores únicos: [0, 1]
+
+## NaN / Inf
+- NaN: {'mean_sent_len': 0, 'mean_word_len': 0, 'ttr': 0, 'lex_density': 0, 'contraction_ratio': 0, 'hedging_ratio': 0, 'punt_density': 0, 'label': 0}
+- Inf: {'mean_sent_len': 0, 'mean_word_len': 0, 'ttr': 0, 'lex_density': 0, 'contraction_ratio': 0, 'hedging_ratio': 0, 'punt_density': 0}
+
+## Outliers por IQR
+- Outliers detectados: {'mean_sent_len': 282, 'mean_word_len': 46, 'ttr': 350, 'lex_density': 180, 'contraction_ratio': 1430, 'hedging_ratio': 1919, 'punt_density': 356}
+{
+  "mean_sent_len": {
+    "min": 7.0,
+    "q1": 21.666666666666668,
+    "median": 24.5,
+    "q3": 27.7,
+    "max": 66.0,
+    "iqr": 6.033333333333331,
+    "low_bound": 12.61666666666667,
+    "up_bound": 36.75
+  },
+  "mean_word_len": {
+    "min": 2.333333333333333,
+    "q1": 5.599125947366416,
+    "median": 5.95260663507109,
+    "q3": 6.27614241659658,
+    "max": 8.375,
+    "iqr": 0.6770164692301632,
+    "low_bound": 4.583601243521171,
+    "up_bound": 7.291667120441824
+  },
+  "ttr": {
+    "min": 0.2630057803468208,
+    "q1": 0.5736040609137056,
+    "median": 0.6206896551724138,
+    "q3": 0.6683937823834197,
+    "max": 1.0,
+    "iqr": 0.0947897214697141,
+    "low_bound": 0.4314194787091345,
+    "up_bound": 0.8105783645879909
+  },
+  "lex_density": {
+    "min": 0.0769230769230769,
+    "q1": 0.5609110853013293,
+    "median": 0.6028708133971292,
+    "q3": 0.6407185628742516,
+    "max": 1.0,
+    "iqr": 0.07980747757292228,
+    "low_bound": 0.44119986894194585,
+    "up_bound": 0.760429779233635
+  },
+  "contraction_ratio": {
+    "min": 0.0,
+    "q1": 0.0,
+    "median": 0.0,
+    "q3": 0.0,
+    "max": 0.0531914893617021,
+    "iqr": 0.0,
+    "low_bound": 0.0,
+    "up_bound": 0.0
+  },
+  "hedging_ratio": {
+    "min": 0.0,
+    "q1": 0.0,
+    "median": 0.0,
+    "q3": 0.0,
+    "max": 0.053763440860215,
+    "iqr": 0.0,
+    "low_bound": 0.0,
+    "up_bound": 0.0
+  },
+  "punt_density": {
+    "min": 0.0,
+    "q1": 0.0927835051546391,
+    "median": 0.1111111111111111,
+    "q3": 0.1330049261083744,
+    "max": 0.4776119402985074,
+    "iqr": 0.04022142095373529,
+    "low_bound": 0.032451373724036156,
+    "up_bound": 0.19333705753897734
+  }
+}
+
+## Duplicados
+- Duplicados en features: 16
+
+## Versiones de librerías
+{
+  "python": "3.12.13",
+  "pandas": "2.2.2",
+  "numpy": "2.0.2"
+}
+
+## Recomendaciones
+- Ninguna alerta relevante. Puedes continuar con el modelado.

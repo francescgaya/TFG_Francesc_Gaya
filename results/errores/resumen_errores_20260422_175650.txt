@@ -1,0 +1,22 @@
+run_id: 20260422_175650
+modelo: SVM_rbf
+metrics_file: /content/drive/MyDrive/Colab Notebooks/TFG/results/metrics_20260422_175650.csv
+
+Matriz de confusión (labels [0,1]):
+[[806 191]
+ [143 857]]
+
+TN=806 | FP=191 | FN=143 | TP=857
+
+Classification report:
+              precision    recall  f1-score   support
+
+           0     0.8493    0.8084    0.8284       997
+           1     0.8177    0.8570    0.8369      1000
+
+    accuracy                         0.8327      1997
+   macro avg     0.8335    0.8327    0.8326      1997
+weighted avg     0.8335    0.8327    0.8326      1997
+
+ROC-AUC (test): 0.9093681043129388
+PR-AUC  (test): 0.9074531679011142
